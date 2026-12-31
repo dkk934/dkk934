@@ -6,7 +6,7 @@
 
  
 - 📫 Reach me at **dkking934@gmail.com**
-<img src="./snake.svg" width="100%" alt="Profile Banner">
+<img src="./files/snake.svg" width="100%" alt="Profile Banner">
 ---
 
 <h3 align="center">🌐 Connect with Me</h3>
