@@ -1,0 +1,20 @@
+{
+  "name": "Hi, I'm Your Name",
+  "lines": [
+    "Software developer based in India",
+    "I build web apps with JavaScript and Python",
+    "Currently learning cloud and system design",
+    "Open to collaboration on open source projects",
+    "Reach me at you@example.com"
+  ],
+  "words_to_eat": 8,
+  "loop_seconds": 36,
+  "start_length": 7,
+  "colors": {
+    "name": "#58a6ff",
+    "text": "#e6edf3",
+    "snake": "#3fb950",
+    "snake_alt": "#2ea043",
+    "tongue": "#ff7b72"
+  }
+}
