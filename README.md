@@ -1,8 +1,8 @@
 
 <img src="https://komarev.com/ghpvc/?username=dkk934&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 
-<h1 align="center">Hi 👋, I'm DK</h1>
-<h3 align="center">A Passionate Fullstack Developer from India</h3>
+<h1 align="center">Hi, I'm DK934</h1>
+<h3 align="center">Aspiring Machine Learning Engineer | Python | Rust | PyTorch | Neural Networks | Machine Learning & Pattern Recognition</h3>
 
 - 🔭 I’m currently working on **Social Site**  
 - 📫 Reach me at **dkking934@gmail.com**
