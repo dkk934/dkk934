@@ -1,40 +1,9 @@
 
 <img src="https://komarev.com/ghpvc/?username=dkk934&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 
-<h1 align="center">Hi, I'm DK934</h1>
-<h3 align="center">Aspiring Machine Learning Engineer | Python | Rust | PyTorch |<br /> Neural Networks | Machine Learning & Pattern Recognition</h3>
-
- 
-- 📫 Reach me at **dkking934@gmail.com**
 <img src="ship.svg" width="100%" alt="Profile Banner">
 ---
 
-<h3 align="center">🌐 Connect with Me</h3>
-<p align="center">
-  <a href="https://linkedin.com/in/deepak ch." target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://fb.com/dk king" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
-  </a>
-  <a href="https://instagram.com/dkking5143" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://discord.gg/dk_701" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
-  </a>
-</p>
-
----
-
-<h3 align="center">⚙️ Languages and Tools</h3>
-<p align="center">
-  <a href="#">
-    <img src="https://skillicons.dev/icons?i=html,css,c,cs,cpp,py,js,java,react,vite,expressjs,nodejs,mysql,postgres,git,github,vscode,npm,postman,unity,stackoverflow&perline=10" alt="Languages and Tools">
-  </a>
-</p>
-
----
 
 <h3 align="center">🏆 Achievements</h3>
 <p align="center">
