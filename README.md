@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://dkk934.github.io/profile/">
-    <img src="./ship.svg" alt="Cockpit flight into a wormhole. Click to enter." width="100%">
+    <img src="./ship0.svg" alt="Cockpit flight into a wormhole. Click to enter." width="100%">
   </a>
 </p>
 ---
